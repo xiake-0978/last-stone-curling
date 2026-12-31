@@ -1,0 +1,23 @@
+# Last Stone — a curling game
+
+A complete, original curling match in the browser: four ends, four stones
+per team, hammer and last-stone advantage, guards, draws and take-outs
+against a rival skip who reads the house and calls its shots.
+
+**Play:** `node serve.ts`, then open http://localhost:8080
+(Node 22.18+, no build step, no network — everything is static files.)
+
+- Aim with the mouse (or ←/→), set weight with the wheel or ↑/↓
+- Q / E picks the handle — the stone curls as it slows
+- Click or SPACE throws; hold click/SPACE while it runs to sweep:
+  sweeping stretches the run and holds the line, leaving a brush trail
+- Closest stone to the button scores; only one team scores per end,
+  and the scoring team gives up the hammer
+
+Physics is honest: pebbled-ice friction, late-biting curl, granite
+collisions, hog-line and back-line rules. Sound is synthesized with
+WebAudio — no audio files.
+
+Entry for the make.fun bounty "Make the best curling game".
+`main.ts` hands in `game/`, `screenshots/` and the dossier.
+MIT licensed.
