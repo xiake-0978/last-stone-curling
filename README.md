@@ -13,6 +13,9 @@ against a rival skip who reads the house and calls its shots.
   sweeping stretches the run and holds the line, leaving a brush trail
 - Closest stone to the button scores; only one team scores per end,
   and the scoring team gives up the hammer
+- Tip: sweep early on a light draw to stretch it into the house, and
+  stop sweeping once the stone is on line — late sweeping mostly
+  holds the line rather than adding distance
 
 Physics is honest: pebbled-ice friction, late-biting curl, granite
 collisions, hog-line and back-line rules. Sound is synthesized with
