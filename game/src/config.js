@@ -10,7 +10,7 @@ export const SHEET = {
 };
 export const STONE_R = 17;
 export const FRICTION = 26;        // px/s^2 deceleration on pebbled ice
-export const SWEEP_FRICTION = 22.5;  // sweeping warms the ice: stone runs farther
+export const SWEEP_FRICTION = 22.2;  // sweeping warms the ice: stone runs farther (tuned 22.5 -> 22.2 so a well-timed sweep can just save a light draw)
 export const CURL = 3.6;           // lateral px/s^2 at full handle, grows as stone slows
 export const RESTITUTION = 0.92;   // granite on granite
 export const STONES_PER_END = 4;   // per team, a brisk club end
